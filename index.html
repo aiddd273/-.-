@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">   
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Курс JavaScript</title>
+	<script>
+        //1-7
+		// инициализация переменных
+		let name = 'Василий';
+        let login = 'vasya123'; 
+        let age = '18';
+        let email = 'vasya123@mail.ru';
+        //1-8
+        let surname='Иванов';
+        let nname='Олег';
+        let patronymic='Петрович';
+        let ocupatiom='Доцент кафедры математики';
+        let degree=' Высшее профессиональное';
+        let category='Первая квалификационная категория';
+        let education='Московский государственный университет имени М.В. Ломоносова (МГУ).';
+        let discipline='Алгебра и геометрия, теория вероятностей';
+        let note='Отличается высоким уровнем подготовки студентов благодаря инновационным методикам обучения и индивидуальным подходам к каждому ученику. Регулярно участвует в конференциях и семинарах, повышая свою квалификацию и внедряя современные технологии в образовательный процесс.';
+	</script>
+</head>
+
+<body>
+	<h1>задания</h1>
+	<header>
+		<h1 align = "center">Введение в JavaScript</h1>
+	</header>	
+	
+	<div class="content">
+		<script>
+            //1-6
+            document.write("<h2>Ты и Вы</h2>");
+			document.write("<h3>А.С. Пушкин</h3>");
+			document.write("Пустое вы сердечным ты</br>");
+			document.write("Она, обиолвясь, заменила.<br>");
+			document.write("И все счастливые мечты<br>");
+			document.write("В душе влюбденной возбудила.<br>");
+			document.write("Пред ней задумчиво стою,<br>");
+			document.write("Свести очей с нее нет силы;<br>");
+            document.write("И говорю ей: как вы милы!<br>");
+			document.write("И мыслю: как тебя люблю!<br>");
+
+
+            //1-7
+			// выведем значения переменных
+			console.log("Исходные значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+			
+			// переопределим значения переменных
+			name = 'Анна';
+			login = 'anyta987';
+			age = '17';
+			email = 'anyta987@mail.ru';
+			
+			// выведем новые значения переменных
+			console.log("Новые значения переменных");
+			console.log('Имя: ' + name);
+			console.log('Логин:' + login);
+			console.log('Возраст:' + age);
+			console.log('E-mail:' + email);
+
+            //1-8
+            document.write("<h2>" + surname + " ");
+			document.write(nname + " ");
+			document.write(patronymic + "</h2>");
+			document.write("<b>Должность: </b>" + ocupatiom + "<br><br>");
+			document.write("<b>Уровень образования: </b>" + degree + "<br><br>");
+			document.write("<b>Категория: </b>" + category + "<br><br>");
+			document.write("<b>Образование: </b>" + education + "<br><br>");
+			document.write("<b>Дисциплина: </b>" + discipline + "<br><br>");
+			document.write("<b>Примечание: </b>" + note);
+		</script>
+	</div>
+</body>
+</html>
